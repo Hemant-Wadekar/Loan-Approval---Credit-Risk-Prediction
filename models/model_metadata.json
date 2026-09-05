@@ -1,0 +1,40 @@
+{
+    "num_cols": [
+        "Dependents",
+        "ApplicantIncome",
+        "CoapplicantIncome",
+        "LoanAmount",
+        "Loan_Amount_Term",
+        "Credit_History",
+        "Total_Income",
+        "Loan_Amount_Term_Years"
+    ],
+    "cat_cols": [
+        "Gender",
+        "Married",
+        "Education",
+        "Self_Employed",
+        "Property_Area"
+    ],
+    "feature_names": [
+        "Dependents",
+        "ApplicantIncome",
+        "CoapplicantIncome",
+        "LoanAmount",
+        "Loan_Amount_Term",
+        "Credit_History",
+        "Total_Income",
+        "Loan_Amount_Term_Years",
+        "Gender_Female",
+        "Gender_Male",
+        "Married_No",
+        "Married_Yes",
+        "Education_Graduate",
+        "Education_Not Graduate",
+        "Self_Employed_No",
+        "Self_Employed_Yes",
+        "Property_Area_Rural",
+        "Property_Area_Semiurban",
+        "Property_Area_Urban"
+    ]
+}
